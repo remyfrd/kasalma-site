@@ -3,11 +3,11 @@
     "apps": [],
     "details": [
       {
-        "appIDs": ["TEAM_ID.com.kasalma.app"],
+        "appIDs": ["K2G792BJK3.com.kasalma.app"],
         "components": [
           { "/": "/r/*", "comment": "Invitation dans une tribu" }
         ],
-        "appID": "TEAM_ID.com.kasalma.app",
+        "appID": "K2G792BJK3.com.kasalma.app",
         "paths": ["/r/*"]
       }
     ]
