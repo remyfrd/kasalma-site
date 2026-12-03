@@ -31,6 +31,16 @@ cd docs && python3 -m http.server 8000   # puis http://localhost:8000
    ```
    Le `siteTag` n'est pas le jeton du beacon : il apparaît dans l'URL de la page Web Analytics du site. La clé API Formspree, facultative, va dans `~/.config/kasalma-report/formspree_key` (sinon le nombre d'inscrits est à lire dans Formspree).
 
+## Liens d'invitation (`kasalma.com/r/<code>`)
+
+Dans l'app, on invite un autre adulte avec un message qui contient `https://kasalma.com/r/<code>` (ex. `CHEZJULIE-K7P4QX`).
+
+- **App installée** : le lien ouvre l'app directement, grâce aux fichiers d'association `docs/.well-known/apple-app-site-association` (liens universels iOS, chemins `/r/*` seulement) et `docs/.well-known/assetlinks.json` (App Links Android, package `com.kasalma.app`).
+- **Sinon** : le lien arrive sur le site. GitHub Pages ne sait pas servir des chemins dynamiques, mais il sert `docs/404.html` pour toute adresse absente, **en gardant l'adresse demandée**. Ce 404 charge `assets/invitation.js` : si l'adresse commence par `/r/`, le script remplace la page 404 par l'invitation (modèle `<template>` dans le même fichier), sinon la page 404 normale reste. C'est la technique la plus robuste sur Pages : pas de redirection, pas de page par code, et l'adresse reste celle du message.
+- L'invitation affiche le code (lu dans l'adresse, mis en majuscules, vérifié avec `^[A-Z0-9-]{6,40}$`, affiché par `textContent`), un bouton « Copier le code », les boutons des deux stores et un lien `kasalma://r/<code>`. Code absent ou invalide : invitation générique qui demande le code. Aucun appel à l'API.
+- La page répond avec un statut HTTP 404 et porte `noindex` : elle n'est ni indexée ni dans le sitemap. Les aperçus de lien (WhatsApp, SMS) affichent donc peu de chose : c'est le texte du message qui explique l'invitation.
+- `docs/.nojekyll` (déjà présent) empêche Jekyll d'ignorer le dossier `.well-known`. Le site n'utilise pas Jekyll.
+
 ## Suivi des chiffres (`tools/`)
 
 Les identifiants viennent de PokerPerf : même compte Google (`~/.config/pokerperf-gsc/`) et même compte Cloudflare (`~/.config/pokerperf-cf/`). Rien de secret n'est dans le dépôt.
@@ -46,6 +56,9 @@ L'éditeur (repris de PokerPerf), le service d'e-mails (Brevo, comme PokerPerf) 
 
 - **Médiateur de la consommation** : il est obligatoire pour vendre à des particuliers. Le nommer dans les CGU (§ 15) avant d'ouvrir l'offre premium.
 - **Vérifier le service d'e-mails** : si l'API Kasalma n'utilise pas Brevo, corriger la confidentialité (§ 6).
+- **Lien App Store** : remplacer `APP_STORE_URL` dans `docs/assets/invitation.js` par l'adresse de la fiche (`https://apps.apple.com/fr/app/kasalma/id<numéro>`). En attendant, le bouton mène à l'accueil. `PLAY_STORE_URL` est déjà rempli (`https://play.google.com/store/apps/details?id=com.kasalma.app`) : il marchera dès que la fiche Play sera publique.
+- **Liens universels iOS** : remplacer `TEAM_ID` (2 fois) dans `docs/.well-known/apple-app-site-association` par le Team ID (Apple Developer > Membership). GitHub Pages sert ce fichier sans `Content-Type: application/json` : c'est accepté par le CDN d'Apple depuis iOS 14, mais il faut vérifier après la mise en ligne avec l'outil de validation d'Apple (ou `curl https://app-site-association.cdn-apple.com/a/v1/kasalma.com`).
+- **App Links Android** : remplacer `SHA256_FINGERPRINT_DE_LA_CLE_DE_SIGNATURE_PLAY` dans `docs/.well-known/assetlinks.json` par l'empreinte SHA-256 de la clé de signature d'app (Play Console > Intégrité de l'app > Signature d'app). Pour tester aussi les builds hors Play (EAS), ajouter leur empreinte dans la même liste. Vérifier ensuite avec `https://digitalassetlinks.googleapis.com/v1/statements:list?source.web.site=https://kasalma.com&relation=delegate_permission/common.handle_all_urls`.
 - Ajouter au tableau des prestataires tout nouvel outil : gestion d'abonnements (RevenueCat…), suivi d'erreurs (Sentry…).
 
 Les textes légaux décrivent la v1 prévue dans `../cadrage-v1.md`. Il faut les relire à chaque nouvelle fonction qui touche aux données. Aucun juriste ne les a validés.
