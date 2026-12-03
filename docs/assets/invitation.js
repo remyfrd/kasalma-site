@@ -8,7 +8,7 @@
 
   /* Liens des stores. Remplacer APP_STORE_URL par l'adresse de la fiche App Store
      (ex. https://apps.apple.com/fr/app/kasalma/id1234567890) une fois l'app publiée.
-     Tant qu'un lien contient encore son nom de remplacement, le bouton mène à l'accueil. */
+     Tant qu'un lien contient encore son nom de remplacement, son bouton n'est pas affiché. */
   var APP_STORE_URL = 'APP_STORE_URL';
   var PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.kasalma.app';
 
@@ -61,8 +61,13 @@
 
     invitation.querySelectorAll('[data-avec-code]').forEach(function (el) { el.hidden = !avecCode; });
     invitation.querySelectorAll('[data-sans-code]').forEach(function (el) { el.hidden = avecCode; });
-    invitation.querySelector('[data-store="ios"]').href = lienStore(APP_STORE_URL);
-    invitation.querySelector('[data-store="android"]').href = lienStore(PLAY_STORE_URL);
+    /* Un store sans adresse réelle : son bouton est retiré (jamais un lien qui ment). */
+    [['ios', APP_STORE_URL], ['android', PLAY_STORE_URL]].forEach(function (store) {
+      var lien = invitation.querySelector('[data-store="' + store[0] + '"]');
+      var adresse = lienStore(store[1]);
+      if (adresse === '/') lien.parentNode.remove();
+      else lien.href = adresse;
+    });
 
     if (avecCode) {
       var zoneCode = invitation.querySelector('[data-code]');
