@@ -588,3 +588,14 @@ main.landing { padding: 0; }
 @media (max-width: 559px) {
   .site-nav li:has(> a[href^="#"]:not(.nav-cta)) { display: none; }
 }
+
+/* Liens vers les stores (accueil, en haut et en bas). */
+.stores { list-style: none; margin: 24px 0 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.stores li { margin: 0; padding: 0; }
+.stores .btn { min-width: 15rem; }
+.stores-center { text-align: center; }
+.stores-center .stores { justify-content: center; }
+@media (max-width: 30rem) {
+  .stores li { flex: 1 1 100%; }
+  .stores .btn { width: 100%; min-width: 0; }
+}

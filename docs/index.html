@@ -4,7 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kasalma · l'app qui allège la charge mentale de la famille</title>
-  <meta name="description" content="Dis ce qui arrive : un anniversaire, une activité, un repas chez Mamie. Kasalma anticipe tout ce qu'il faut prévoir et le répartit dans la famille. Bientôt sur Android et iPhone.">
+  <meta name="description" content="Dis ce qui arrive : un anniversaire, une activité, un repas chez Mamie. Kasalma anticipe tout ce qu'il faut prévoir et le répartit dans la famille. Gratuite sur Android et iPhone.">
+  <meta name="apple-itunes-app" content="app-id=6840572703">
   <link rel="canonical" href="https://kasalma.com/">
   <meta name="theme-color" content="#FFF8F1" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#33231E" media="(prefers-color-scheme: dark)">
@@ -44,10 +45,20 @@
         "publisher": { "@id": "https://kasalma.com/#org" }
       },
       {
+        "@type": "MobileApplication",
+        "name": "Kasalma",
+        "operatingSystem": "iOS, Android",
+        "applicationCategory": "LifestyleApplication",
+        "inLanguage": "fr-FR",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+        "publisher": { "@id": "https://kasalma.com/#org" },
+        "sameAs": ["https://apps.apple.com/fr/app/kasalma-organisation-famille/id6840572703", "https://play.google.com/store/apps/details?id=com.kasalma.app"]
+      },
+      {
         "@type": "FAQPage",
         "mainEntity": [
-          { "@type": "Question", "name": "Quand sort Kasalma ?", "acceptedAnswer": { "@type": "Answer", "text": "Kasalma est en cours de développement, pour Android et iPhone. Inscris-toi à la liste d'attente : on te prévient dès qu'elle est prête." } },
-          { "@type": "Question", "name": "Est-ce que c'est gratuit ?", "acceptedAnswer": { "@type": "Answer", "text": "L'essentiel sera gratuit. Une offre premium, valable pour toute la tribu, ajoutera des fonctions en plus." } },
+          { "@type": "Question", "name": "Où trouver Kasalma ?", "acceptedAnswer": { "@type": "Answer", "text": "Kasalma est disponible sur l'App Store pour iPhone et sur Google Play pour Android." } },
+          { "@type": "Question", "name": "Est-ce que c'est gratuit ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui, l'essentiel est gratuit. Kasalma+, valable pour toute la tribu, permet d'ajouter sans limite." } },
           { "@type": "Question", "name": "Faut-il que tout le monde ait l'app ?", "acceptedAnswer": { "@type": "Answer", "text": "Non. Les enfants n'ont pas besoin de téléphone : tu crées pour eux un simple profil. L'autre adulte peut rejoindre la tribu quand il veut, et tu peux commencer seule ou seul." } },
           { "@type": "Question", "name": "Est-ce que ça remplace mon agenda ?", "acceptedAnswer": { "@type": "Answer", "text": "Non, Kasalma s'ajoute à ton agenda. Tu peux y abonner Google Agenda ou le calendrier de l'iPhone pour voir les événements et les trajets à côté du reste." } },
           { "@type": "Question", "name": "Que deviennent nos données ?", "acceptedAnswer": { "@type": "Answer", "text": "Elles sont hébergées en France, sans publicité ni revente. Tu peux les exporter et supprimer ton compte depuis l'app, à tout moment." } }
@@ -67,7 +78,7 @@
         <ul>
           <li><a href="#comment">Comment ça marche</a></li>
           <li><a href="#questions">Questions</a></li>
-          <li><a class="nav-cta" href="#attente">Être prévenu·e</a></li>
+          <li><a class="nav-cta" href="#telecharger">Télécharger</a></li>
         </ul>
       </nav>
     </div>
@@ -77,28 +88,14 @@
     <section class="hero-split" aria-labelledby="titre">
       <div class="wrap wrap-wide hero-grid">
         <div class="hero-text">
-          <p class="eyebrow">Bientôt sur Android et iPhone</p>
+          <p class="eyebrow">Gratuite sur Android et iPhone</p>
           <h1 id="titre">La maison qui pense à ce qu'on oublie</h1>
           <p class="lead">Tu dis ce qui arrive : un anniversaire, une activité, un repas chez Mamie. Kasalma anticipe tout ce que ça implique, le répartit dans la tribu et te montre ce qu'il y a à faire aujourd'hui.</p>
 
-          <form class="waitlist" data-waitlist action="https://formspree.io/f/xwlozjbp" method="POST" aria-labelledby="attente-titre-1">
-            <h2 id="attente-titre-1" class="waitlist-title">Sois prévenu·e de la sortie</h2>
-            <div class="waitlist-row">
-              <label class="sr-only" for="email-1">Ton adresse e-mail</label>
-              <input id="email-1" type="email" name="email" required autocomplete="email" placeholder="ton@email.fr">
-              <button class="btn" type="submit">Me prévenir</button>
-            </div>
-            <fieldset class="device">
-              <legend>Ton téléphone <span class="optional">(facultatif)</span></legend>
-              <label><input type="radio" name="telephone" value="android"> Android</label>
-              <label><input type="radio" name="telephone" value="iphone"> iPhone</label>
-            </fieldset>
-            <input type="hidden" name="source" value="accueil-haut">
-            <input type="hidden" name="_subject" value="Liste d'attente Kasalma">
-            <div class="hp" aria-hidden="true"><label>Ne pas remplir <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
-            <p class="fine">Un seul e-mail à la sortie de l'app, rien d'autre. <a href="fr/confidentialite/#site">Ce qu'on fait de ton adresse</a>.</p>
-            <p class="status" data-status role="status" aria-live="polite"></p>
-          </form>
+          <ul class="stores" aria-label="Télécharger Kasalma">
+              <li><a class="btn" href="https://apps.apple.com/fr/app/kasalma-organisation-famille/id6840572703">Télécharger sur l'App Store</a></li>
+              <li><a class="btn" href="https://play.google.com/store/apps/details?id=com.kasalma.app">Disponible sur Google Play</a></li>
+            </ul>
         </div>
         <div class="hero-visual">
           <picture>
@@ -178,12 +175,12 @@
         <h2 id="questions-titre" class="section-title">Questions</h2>
         <div class="faq">
           <details>
-            <summary>Quand sort Kasalma ?</summary>
-            <p>Kasalma est en cours de développement, pour Android et iPhone. Inscris-toi à la liste d'attente : on te prévient dès qu'elle est prête.</p>
+            <summary>Où trouver Kasalma ?</summary>
+            <p>Kasalma est disponible sur l'<a href="https://apps.apple.com/fr/app/kasalma-organisation-famille/id6840572703">App Store</a> pour iPhone et sur <a href="https://play.google.com/store/apps/details?id=com.kasalma.app">Google Play</a> pour Android.</p>
           </details>
           <details>
             <summary>Est-ce que c'est gratuit ?</summary>
-            <p>L'essentiel sera gratuit. Une offre premium, valable pour toute la tribu, ajoutera des fonctions en plus.</p>
+            <p>Oui, l'essentiel est gratuit. Kasalma+, valable pour toute la tribu, permet d'ajouter sans limite.</p>
           </details>
           <details>
             <summary>Faut-il que tout le monde ait l'app ?</summary>
@@ -201,27 +198,14 @@
       </div>
     </section>
 
-    <section id="attente" class="section section-hearth" aria-labelledby="attente-titre-2">
-      <div class="wrap">
+    <section id="telecharger" class="section section-hearth" aria-labelledby="telecharger-titre">
+      <div class="wrap stores-center">
         <img class="cta-alma" src="assets/alma.svg" alt="" width="96" height="112">
-        <form class="waitlist waitlist-center" data-waitlist action="https://formspree.io/f/xwlozjbp" method="POST" aria-labelledby="attente-titre-2">
-          <h2 id="attente-titre-2" class="section-title">Alma te prévient dès que c'est prêt</h2>
-          <div class="waitlist-row">
-            <label class="sr-only" for="email-2">Ton adresse e-mail</label>
-            <input id="email-2" type="email" name="email" required autocomplete="email" placeholder="ton@email.fr">
-            <button class="btn" type="submit">Me prévenir</button>
-          </div>
-          <fieldset class="device">
-            <legend>Ton téléphone <span class="optional">(facultatif)</span></legend>
-            <label><input type="radio" name="telephone" value="android"> Android</label>
-            <label><input type="radio" name="telephone" value="iphone"> iPhone</label>
-          </fieldset>
-          <input type="hidden" name="source" value="accueil-bas">
-          <input type="hidden" name="_subject" value="Liste d'attente Kasalma">
-          <div class="hp" aria-hidden="true"><label>Ne pas remplir <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
-          <p class="fine">Un seul e-mail à la sortie de l'app, rien d'autre. <a href="fr/confidentialite/#site">Ce qu'on fait de ton adresse</a>.</p>
-          <p class="status" data-status role="status" aria-live="polite"></p>
-        </form>
+        <h2 id="telecharger-titre" class="section-title">Alma t'attend à la maison</h2>
+        <ul class="stores" aria-label="Télécharger Kasalma">
+              <li><a class="btn" href="https://apps.apple.com/fr/app/kasalma-organisation-famille/id6840572703">Télécharger sur l'App Store</a></li>
+              <li><a class="btn" href="https://play.google.com/store/apps/details?id=com.kasalma.app">Disponible sur Google Play</a></li>
+            </ul>
       </div>
     </section>
   </main>
