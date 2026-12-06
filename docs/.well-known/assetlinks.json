@@ -4,7 +4,7 @@
     "target": {
       "namespace": "android_app",
       "package_name": "com.kasalma.app",
-      "sha256_cert_fingerprints": ["SHA256_FINGERPRINT_DE_LA_CLE_DE_SIGNATURE_PLAY"]
+      "sha256_cert_fingerprints": ["18:07:58:73:51:F5:93:EE:64:88:BC:4D:B6:7F:3C:98:3F:6C:06:00:A7:E5:28:1B:E1:07:89:9D:71:BE:3A:DA"]
     }
   }
 ]
