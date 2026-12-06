@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["K2G792BJK3.com.kasalma.app"],
+        "components": [
+          { "/": "/r/*", "comment": "Invitation dans une tribu" }
+        ],
+        "appID": "K2G792BJK3.com.kasalma.app",
+        "paths": ["/r/*"]
+      }
+    ]
+  }
+}

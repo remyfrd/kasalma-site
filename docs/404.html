@@ -5,6 +5,9 @@
   <meta name="robots" content="noindex">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Page introuvable · Kasalma</title>
+  <meta name="theme-color" content="#FFF8F1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#33231E" media="(prefers-color-scheme: dark)">
+  <!-- Chemins absolus : cette page est servie à n'importe quelle profondeur (/r/<code>, /une/page/absente…). -->
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.css">
   <script src="/assets/site.js" defer></script>
@@ -12,14 +15,54 @@
 <body>
   <main id="contenu">
     <div class="wrap">
-      <div class="hero">
+      <!-- Page 404 normale. Sur /r/<code>, assets/invitation.js la remplace par le modèle « invitation » ci-dessous. -->
+      <div class="hero" id="page">
         <img src="/assets/alma.svg" alt="" width="140" height="163">
         <h1>Cette page n'existe pas</h1>
         <p class="tagline">Alma a cherché partout, sans la trouver.</p>
+        <noscript>
+          <p>Tu as reçu un lien d'invitation Kasalma ? Installe l'app, puis choisis « Rejoindre une tribu » et tape le code écrit dans le message.</p>
+        </noscript>
         <p><a href="/">Retour à l'accueil</a></p>
-        <p>Besoin d'un coup de main ? Consultez la <a href="/fr/aide/">page d'aide</a>.</p>
+        <p>Besoin d'un coup de main ? Consulte la <a href="/fr/aide/">page d'aide</a>.</p>
       </div>
     </div>
   </main>
+
+  <!-- Invitation dans une tribu (kasalma.com/r/<code>), pour qui n'a pas encore l'app.
+       Un <template> n'est ni affiché ni lu : la page n'a donc toujours qu'un seul h1. -->
+  <template id="modele-invitation">
+    <div class="hero invitation" id="page">
+      <img src="/assets/alma.svg" alt="" width="140" height="163">
+      <h1>Une tribu t'attend sur Kasalma</h1>
+
+      <div data-avec-code>
+        <p class="tagline">Kasalma allège la charge mentale de la famille. Voici ton code pour rejoindre la tribu&nbsp;:</p>
+        <p class="invite-code" id="code-invitation" data-code></p>
+        <p>
+          <button type="button" class="btn btn-secondary" data-copier>Copier le code</button>
+        </p>
+        <p class="status" role="status" aria-live="polite" data-annonce></p>
+      </div>
+
+      <div data-sans-code hidden>
+        <p class="tagline">Kasalma allège la charge mentale de la famille. Pour rejoindre la tribu, il te faut le code d'invitation&nbsp;: demande le code à qui t'a envoyé le lien.</p>
+      </div>
+
+      <h2 class="invite-step">Installe l'app</h2>
+      <ul class="stores">
+        <li><a class="btn" data-store="ios" href="/">Télécharger sur l'App Store</a></li>
+        <li><a class="btn" data-store="android" href="/">Disponible sur Google Play</a></li>
+      </ul>
+      <p data-avec-code>Une fois l'app installée, rouvre ce lien ou tape ce code.</p>
+      <p data-sans-code hidden>Une fois l'app installée, choisis « Rejoindre une tribu » et tape le code.</p>
+
+      <p data-avec-code><a class="open-app" data-ouvrir href="kasalma://r/">Ouvrir dans l'app</a></p>
+
+      <p class="fine">Besoin d'un coup de main ? Va voir la <a href="/fr/aide/">page d'aide</a> ou découvre <a href="/">Kasalma</a>.</p>
+    </div>
+  </template>
+
+  <script src="/assets/invitation.js"></script>
 </body>
 </html>

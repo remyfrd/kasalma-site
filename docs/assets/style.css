@@ -599,3 +599,56 @@ main.landing { padding: 0; }
   .stores li { flex: 1 1 100%; }
   .stores .btn { width: 100%; min-width: 0; }
 }
+
+/* ——— Invitation dans une tribu (404.html sur /r/<code>) ——— */
+.btn-secondary {
+  background: var(--surface-card);
+  color: var(--text-strong);
+  border: 2px solid var(--accent);
+}
+.btn-secondary:hover { background: var(--surface-hearth); }
+
+.invite-code {
+  margin: 0 auto 16px;
+  padding: 16px 20px;
+  max-width: 100%;
+  background: var(--surface-card);
+  border: 2px dashed var(--border-strong);
+  border-radius: var(--radius-card);
+  color: var(--text-strong);
+  font: 800 clamp(1.5rem, 1rem + 3vw, 2.25rem)/1.25 ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  letter-spacing: 0.06em;
+  overflow-wrap: anywhere;
+  user-select: all;
+  -webkit-user-select: all;
+}
+
+/* La zone d'annonce reste dans la page, même vide, pour que la copie soit bien annoncée. */
+.invitation .status:empty { display: block; }
+.invitation .status { min-height: 1.6em; margin: 0 0 8px; }
+
+.invite-step { margin: 24px 0 12px; font-size: 1.1875rem; }
+
+.invitation .stores {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+}
+.invitation .stores li { margin: 0; }
+@media (max-width: 420px) {
+  .invitation .stores { flex-direction: column; justify-self: stretch; }
+  .invitation .stores .btn { width: 100%; }
+}
+
+.open-app {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 8px;
+  font-weight: 800;
+}
+.invitation .fine { margin-top: 16px; }
