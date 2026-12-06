@@ -640,7 +640,7 @@ main.landing { padding: 0; }
 }
 .invitation .stores li { margin: 0; }
 @media (max-width: 420px) {
-  .invitation .stores { flex-direction: column; justify-self: stretch; }
+  .invitation .stores { flex-direction: column; flex-wrap: nowrap; justify-self: stretch; }
   .invitation .stores .btn { width: 100%; }
 }
 
