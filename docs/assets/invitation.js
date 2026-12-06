@@ -6,10 +6,9 @@
 (function () {
   'use strict';
 
-  /* Liens des stores. Remplacer APP_STORE_URL par l'adresse de la fiche App Store
-     (ex. https://apps.apple.com/fr/app/kasalma/id1234567890) une fois l'app publiée.
-     Tant qu'un lien contient encore son nom de remplacement, son bouton n'est pas affiché. */
-  var APP_STORE_URL = 'APP_STORE_URL';
+  /* Liens des stores (les fiches publiées le 04/12/2026). Un lien qui contiendrait encore son
+     nom de remplacement (« APP_STORE_URL ») ne serait pas affiché. */
+  var APP_STORE_URL = 'https://apps.apple.com/fr/app/kasalma-organisation-famille/id6840572703';
   var PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.kasalma.app';
 
   var FORMAT_CODE = /^[A-Z0-9-]{6,40}$/;
