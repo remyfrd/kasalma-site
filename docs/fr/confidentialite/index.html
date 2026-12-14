@@ -31,7 +31,7 @@
   <main id="contenu" tabindex="-1">
     <div class="wrap">
       <h1>Politique de confidentialité</h1>
-      <p class="meta">Dernière mise à jour : 4 décembre 2026</p>
+      <p class="meta">Dernière mise à jour : 14 décembre 2026</p>
 
       <section class="summary-box" aria-labelledby="essentiel">
         <h2 id="essentiel">L'essentiel</h2>
@@ -81,7 +81,7 @@
             <tr><th scope="row" data-label="Catégorie">Organisation</th><td data-label="Exemples">Événements (titre, date, heures, lieu ou hôte si vous les saisissez), activités récurrentes, tâches, qui s'en charge, tâches faites, mercis, étoiles, rappels choisis (dont « Sonner comme un réveil »)</td><td data-label="D'où elles viennent">Les membres de la tribu</td></tr>
             <tr><th scope="row" data-label="Catégorie">Présence</th><td data-label="Exemples">Le fait que vous ayez l'app ouverte en ce moment (petit point vert visible par votre tribu). Calculé en direct, jamais conservé ; vous pouvez le masquer dans Compte et données</td><td data-label="D'où elles viennent">Votre téléphone, pendant que l'app est ouverte</td></tr>
             <tr><th scope="row" data-label="Catégorie">Notifications</th><td data-label="Exemples">Jeton de notification de votre téléphone, plateforme (iOS ou Android), heures calmes et préférences</td><td data-label="D'où elles viennent">Votre téléphone, si vous acceptez les notifications</td></tr>
-            <tr><th scope="row" data-label="Catégorie">Agenda</th><td data-label="Exemples">Lien secret d'abonnement à votre agenda, si vous le créez</td><td data-label="D'où elles viennent">Vous, dans les réglages</td></tr>
+            <tr><th scope="row" data-label="Catégorie">Agenda</th><td data-label="Exemples">Lien secret d'abonnement à votre agenda, si vous le créez. Si vous connectez votre Google Agenda : l'adresse de votre compte Google, l'identifiant de l'agenda « Kasalma » créé dans votre compte, et le jeton qui permet à Kasalma d'y écrire (gardé chiffré).</td><td data-label="D'où elles viennent">Vous, dans les réglages ; Google, quand vous connectez votre agenda</td></tr>
             <tr><th scope="row" data-label="Catégorie">Abonnement</th><td data-label="Exemples">Type d'offre, dates de début et de fin, statut de l'abonnement ou de l'essai gratuit, nombre d'ajouts de la semaine (pour la limite de la version gratuite). <strong>Nous ne voyons jamais vos coordonnées bancaires</strong> : le paiement passe par l'App Store ou Google Play.</td><td data-label="D'où elles viennent">Apple ou Google, via RevenueCat</td></tr>
             <tr><th scope="row" data-label="Catégorie">Technique</th><td data-label="Exemples">Journaux du serveur (date, adresse IP, requête, erreur), version de l'app, rapports de plantage (modèle et système du téléphone, écran concerné) ; pour les alarmes « Sonner comme un réveil », l'état de programmation sur chaque téléphone (programmée, pas encore, coupée dans les réglages), son heure et un code d'échec court, sans le titre de la tâche, visibles des membres de la tribu concernés</td><td data-label="D'où elles viennent">Votre téléphone, automatiquement</td></tr>
             <tr><th scope="row" data-label="Catégorie">Mesure d'audience de l'app</th><td data-label="Exemples">Un identifiant aléatoire créé sur le téléphone, jamais relié à votre compte ; les écrans de l'accueil vus et quittés ; les ouvertures de l'app ; un ajout commencé puis abandonné ; la réponse à l'écran d'abonnement ; la version de l'app et le système (iOS ou Android). <strong>Jamais votre prénom, votre e-mail ni ce que vous saisissez</strong></td><td data-label="D'où elles viennent">Votre téléphone, automatiquement</td></tr>
@@ -89,7 +89,7 @@
         </table>
       </div>
 
-      <p>Nous ne demandons pas et n'utilisons pas votre position, vos contacts, vos photos, votre micro ni votre agenda. Le code postal de la tribu, si vous le donnez, sert uniquement à connaître votre zone de vacances scolaires ; il n'est pas utilisé pour vous localiser. Kasalma n'écrit dans votre agenda que si vous vous abonnez vous-même au lien d'agenda (voir plus bas).</p>
+      <p>Nous ne demandons pas et n'utilisons pas votre position, vos contacts, vos photos, votre micro ni votre agenda. Le code postal de la tribu, si vous le donnez, sert uniquement à connaître votre zone de vacances scolaires ; il n'est pas utilisé pour vous localiser. Kasalma n'écrit dans votre agenda que si vous vous abonnez vous-même au lien d'agenda, ou si vous connectez votre Google Agenda (voir plus bas).</p>
       <p>Les tâches qu'Alma propose sont calculées à partir du type d'événement (un anniversaire appelle un cadeau, une sortie scolaire une autorisation…). Ce sont des règles simples, pas un profilage : nous n'analysons pas vos données pour vous classer ou vous cibler.</p>
       <p>Merci de ne pas saisir dans Kasalma d'informations de santé détaillées : pour un rendez-vous médical, « RDV médecin » suffit.</p>
 
@@ -133,6 +133,7 @@
         <li><strong>Les membres de votre tribu</strong> voient les événements, les tâches, qui s'en occupe, les mercis de la tribu et, sauf si vous le masquez, le fait que vous ayez l'app ouverte. C'est le principe de l'app : la charge se voit, et elle se partage.</li>
         <li><strong>Personne d'autre</strong> : une tribu ne voit jamais les données d'une autre tribu.</li>
         <li><strong>Le lien d'agenda</strong> que vous créez est secret, mais toute personne qui le connaît peut lire son contenu (titres et heures des événements et trajets). Ne le partagez pas, et révoquez-le dans les réglages si besoin.</li>
+        <li id="google-agenda"><strong>Google Agenda, si vous le connectez</strong> : Kasalma crée un agenda dédié, « Kasalma », dans votre compte Google, et y écrit les événements et trajets de votre tribu (titre, lieu, heures, qui garde les enfants). Kasalma demande une seule permission, qui ne donne accès qu'à cet agenda : elle <strong>ne lit pas et ne modifie pas vos autres agendas</strong>, ni rien d'autre dans votre compte Google. Ce que vous y voyez est alors aussi conservé par Google, selon ses propres règles. Vous pouvez déconnecter à tout moment, dans les réglages de l'app ou dans votre compte Google (<a href="https://myaccount.google.com/permissions" rel="noopener">Applications tierces ayant accès à votre compte</a>). L'utilisation par Kasalma des informations reçues des API Google respecte les <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">règles de Google sur les données utilisateur des services API</a>, y compris leurs exigences d'utilisation limitée : ces informations ne servent qu'à tenir cet agenda à jour, elles ne sont ni vendues, ni utilisées pour de la publicité, ni lues par des personnes.</li>
         <li><strong>Nos prestataires techniques</strong>, uniquement pour faire tourner le service (voir la section suivante).</li>
         <li><strong>Les autorités</strong>, uniquement si la loi nous y oblige.</li>
       </ul>
@@ -152,7 +153,7 @@
             <tr><td data-label="Prestataire">PostHog, Inc.</td><td data-label="Rôle">Mesure d'audience anonyme de l'app (écrans de l'accueil, ouvertures), sans nom, e-mail ni contenu de la tribu</td><td data-label="Lieu">Union européenne (Allemagne)</td></tr>
             <tr><td data-label="Prestataire">RevenueCat, Inc.</td><td data-label="Rôle">Suivi des abonnements Kasalma+ achetés sur l'App Store ou Google Play (identifiant technique de la tribu, offre, dates), sans nom, e-mail ni coordonnées bancaires</td><td data-label="Lieu">États-Unis</td></tr>
             <tr><td data-label="Prestataire">Expo (650 Industries, Inc.)</td><td data-label="Rôle">Acheminement des notifications vers Apple et Google, y compris des notifications silencieuses qui permettent à un téléphone de programmer une alarme (elles ne contiennent que l'identifiant de la tribu)</td><td data-label="Lieu">États-Unis</td></tr>
-            <tr><td data-label="Prestataire">Apple et Google</td><td data-label="Rôle">Connexion avec Apple ou Google (si vous la choisissez), notifications, paiement des abonnements</td><td data-label="Lieu">États-Unis et Union européenne</td></tr>
+            <tr><td data-label="Prestataire">Apple et Google</td><td data-label="Rôle">Connexion avec Apple ou Google (si vous la choisissez), notifications, paiement des abonnements ; pour Google, l'agenda « Kasalma » dans votre Google Agenda (si vous le connectez)</td><td data-label="Lieu">États-Unis et Union européenne</td></tr>
           </tbody>
         </table>
       </div>
@@ -164,6 +165,7 @@
         <li><strong>Compte inactif</strong> : après 3 ans sans connexion, nous vous prévenons par e-mail, puis nous supprimons le compte si vous ne répondez pas.</li>
         <li><strong>Tribu</strong> : quand le dernier adulte la quitte, la tribu et tous ses contenus (y compris les profils d'enfants) sont supprimés.</li>
         <li><strong>Codes de connexion</strong> : quelques minutes. <strong>Invitations</strong> : jusqu'à leur acceptation ou leur expiration.</li>
+        <li><strong>Google Agenda connecté</strong> : tant qu'il est connecté. Quand vous déconnectez, quittez la tribu ou supprimez votre compte, Kasalma efface ce qu'elle gardait (adresse du compte Google, jeton), retire son accès chez Google et supprime l'agenda « Kasalma », sauf si vous choisissez de le garder en déconnectant.</li>
         <li><strong>Journaux techniques</strong> : 12 mois au plus.</li>
         <li><strong>Mesure d'audience de l'app</strong> : l'identifiant du téléphone, 13 mois au plus ; les statistiques, 25 mois au plus.</li>
         <li><strong>Données de facturation</strong> transmises par Apple ou Google : 10 ans, comme l'exige le droit comptable.</li>
@@ -175,6 +177,7 @@
         <li>Pas de mot de passe à retenir ni à voler : la connexion se fait par un code à usage unique ou par Apple / Google. Les jetons de session sont rangés dans l'espace sécurisé du téléphone.</li>
         <li>Chaque accès est vérifié : un membre ne peut lire que les tribus dont il fait partie.</li>
         <li>Le lien d'agenda repose sur un jeton long et aléatoire, révocable à tout moment.</li>
+        <li>Le jeton de votre Google Agenda connecté est chiffré dans notre base, avec une clé gardée ailleurs.</li>
       </ul>
       <p>En cas de violation de données présentant un risque pour vous, nous prévenons la CNIL et les personnes concernées dans les délais prévus par la loi.</p>
 
