@@ -1,0 +1,122 @@
+# Mots-clés Kasalma à chiffrer (18/12/2026) — remplace mots-cles-a-mesurer.txt
+# Source : suggestions de Google France (autocomplétion), regroupées par page possible du site.
+# Il manque les VOLUMES → Google Ads > Outils > Keyword Planner :
+#   « Obtenir le volume de recherche et les prévisions »
+#   Localisation : France · Langue : Français · Période : 12 derniers mois
+#   Coller TOUTES les lignes sans « # » (Keyword Planner ignore les doublons), puis « Télécharger » le CSV
+#   et le déposer dans site/seo/ (ex. seo/keyword-planner-2026-12.csv).
+
+# ============ 1. Test de charge mentale ============
+test charge mentale
+test charge mentale couple
+test charge mentale famille
+questionnaire charge mentale
+questionnaire charge mentale couple
+quiz charge mentale
+evaluation charge mentale
+calcul charge mentale couple
+liste charge mentale couple
+charge mentale
+charge mentale couple
+charge mentale maman
+charge mentale maman solo
+charge mentale mere de famille
+charge mentale definition
+
+# ============ 2. Tâches des enfants par âge ============
+tableau des taches enfants
+tableau des taches enfants par age
+tableau des taches enfants a imprimer
+tableau des taches enfants pdf
+taches menageres enfant
+taches menageres enfant par age
+tableau des taches menageres par age
+liste des taches menageres par age
+taches menageres enfant 5 ans
+taches menageres enfant 8 ans
+taches menageres enfant 10 ans
+taches menageres enfant 12 ans
+tableau des taches enfants tdah
+calendrier des taches enfants
+
+# ============ 3. Planning ménage à imprimer ============
+planning menage
+planning menage a imprimer
+planning menage gratuit a imprimer
+planning menage semaine
+planning menage semaine pdf
+planning menage hebdomadaire a imprimer
+planning menage mensuel a imprimer
+planning menage famille a imprimer
+planning menage par piece
+routine menage a imprimer
+planning tache menagere a imprimer gratuit
+
+# ============ 4. Répartition des tâches (couple, famille) ============
+repartition des taches menageres
+repartition taches menageres couple
+repartition taches menageres couple tableau
+repartition taches menageres famille
+repartition taches menageres homme femme
+partage des taches menageres
+partage des taches couple
+partage des taches menageres en famille
+
+# ============ 5. Routines des enfants ============
+routine enfant
+routine enfant a imprimer
+routine enfant matin et soir
+routine enfant matin et soir a imprimer
+routine enfant tableau
+routine du soir enfant
+routine du soir enfant a imprimer
+routine enfant 3 ans
+routine enfant tdah
+
+# ============ 6. Checklists d'événements (catalogue d'Alma) ============
+que prevoir pour un anniversaire enfant
+organiser anniversaire enfant
+organiser anniversaire enfant 5 ans
+organiser anniversaire enfant 6 ans
+organiser anniversaire enfant a la maison
+que prevoir pour un gouter d anniversaire
+liste soiree pyjama
+liste affaire soiree pyjama
+check list soiree pyjama
+soiree pyjama enfant
+liste valise maternite
+liste valise maternite a imprimer
+liste valise vacances enfant
+liste valise vacances famille
+liste affaire vacances enfant
+checklist demenagement
+check list demenagement a imprimer
+liste rentree maternelle
+liste rentree cp
+
+# ============ 7. Garde alternée ============
+calendrier garde alternee
+calendrier garde alternee a imprimer
+calendrier garde alternee 2027
+planning garde alternee
+planning garde alternee application
+organisation garde alternee
+
+# ============ 8. Applis (intention « télécharger ») ============
+application charge mentale
+application charge mentale couple
+application partage charge mentale
+application taches menageres
+application taches menageres couple
+application taches menageres famille
+application taches menageres enfant
+application repartition taches menageres
+application partage taches menageres
+application famille organisation
+application organisation famille gratuit
+meilleur application organisation famille
+agenda familial partage
+agenda familial partage gratuit
+calendrier familial partage
+planning familial partage
+application tache menagere famille gratuit
