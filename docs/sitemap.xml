@@ -1,13 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://kasalma.com/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://kasalma.com/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://kasalma.com/fr/cgu/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://kasalma.com/fr/confidentialite/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://kasalma.com/fr/test-charge-mentale/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://kasalma.com/fr/aide/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://kasalma.com/fr/mentions-legales/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://kasalma.com/en/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://kasalma.com/en/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://kasalma.com/en/terms/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://kasalma.com/en/privacy/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://kasalma.com/en/mental-load-test/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://kasalma.com/en/help/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://kasalma.com/en/legal-notice/</loc><lastmod>2026-12-18</lastmod></url>
 </urlset>

@@ -660,3 +660,56 @@ main.landing { padding: 0; }
   font-weight: 800;
 }
 .invitation .fine { margin-top: 16px; }
+
+/* Test de charge mentale (/fr/test-charge-mentale/, /en/mental-load-test/) */
+.quiz { display: flex; flex-direction: column; gap: 14px; margin: 24px 0 32px; }
+.quiz-howto { margin: 0 0 4px; color: var(--text-muted); }
+.q {
+  margin: 0;
+  padding: 18px 18px 16px;
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-card);
+  background: var(--surface-card);
+}
+.q legend { float: left; width: 100%; padding: 0; margin: 0 0 12px; font-weight: 800; color: var(--text-strong); line-height: 1.35; }
+.q legend + * { clear: both; }
+.q-num {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 1.75rem; height: 1.75rem; margin-right: 8px; border-radius: 50%;
+  background: var(--surface-hearth); font-size: 0.875rem;
+}
+.opts { display: flex; flex-wrap: wrap; gap: 8px; }
+.opt {
+  display: inline-flex; align-items: center; gap: 8px;
+  min-height: 44px; padding: 6px 14px 6px 10px;
+  border: 1px solid var(--border-strong); border-radius: var(--radius-pill);
+  background: var(--bg-app); cursor: pointer; font-weight: 700;
+}
+.opt input { width: 18px; height: 18px; margin: 0; accent-color: var(--accent); }
+.opt:has(input:checked) { background: var(--surface-hearth); border-color: var(--accent); border-width: 2px; padding: 5px 13px 5px 9px; }
+.opt:has(input:focus-visible) { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
+.opt-na { color: var(--text-muted); border-style: dashed; }
+.quiz-submit { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; margin-top: 8px; }
+.quiz-progress { margin: 0; color: var(--text-muted); font-weight: 700; }
+.quiz-error { margin: 0; color: var(--gentle-fg); font-weight: 700; }
+.quiz-error:empty { display: none; }
+.result {
+  margin: 0 0 40px; padding: 24px;
+  border-radius: var(--radius-card); background: var(--surface-hearth);
+}
+.result:focus { outline: none; }
+.result h2 { margin-top: 4px; }
+.result-score { font-size: 1.1875rem; font-weight: 800; margin: 8px 0 12px; }
+.result-bar { height: 14px; border-radius: var(--radius-pill); background: var(--border-soft); overflow: hidden; }
+.result-bar-me { display: block; height: 100%; width: 0; background: var(--accent); border-radius: var(--radius-pill); }
+.result-legend { display: flex; justify-content: space-between; margin: 6px 0 16px; font-size: 0.875rem; font-weight: 700; color: var(--text-muted); }
+.result-next { padding-left: 1.25rem; }
+.result-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+.test-app {
+  display: flex; gap: 20px; align-items: flex-start;
+  margin: 8px 0 40px; padding: 24px;
+  border-radius: var(--radius-card); background: var(--bg-sunken);
+}
+.test-app h2 { margin-top: 0; }
+.test-app img { flex-shrink: 0; }
+@media (max-width: 560px) { .test-app { flex-direction: column; } }
